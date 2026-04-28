@@ -1,0 +1,100 @@
+
+body {
+  font-family: "Outfit", sans-serif;
+  background-color: hsl(30, 18%, 87%);
+}
+main {
+    display: flex;
+  margin: 0 auto;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+.main {
+
+  margin: 0 auto;
+
+  width: 40em;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 0.7em;
+  font-size: 1rem;
+  padding-left: 2em;
+  padding-right: 2em;
+  padding-top: 2em;
+}
+
+.img {
+  width: 100%; 
+  border-radius: 0.7em;
+}
+.title {
+  font-family: "Young Serif", sans-serif;
+  color: hsl(14, 45%, 36%);
+  font-weight: 400;
+}
+
+.preparation {
+  color: hsl(332, 51%, 32%);
+  background-color: hsl(330, 100%, 98%);
+  padding: 0.1em 0 1em 2em;
+  border-radius: 1em;
+}
+.dot {
+  color: hsl(24, 5%, 18%);
+  padding-left: 1em;
+  margin-bottom: 0.7em;
+}
+.dot::marker {
+  color: hsl(332, 51%, 32%);
+}
+h1 {
+  font-size: 2.3rem;
+  font-weight: 400;
+  font-family: "Young Serif", sans-serif;
+}
+.small {
+  font-size: 1.2rem;
+}
+.dot2 {
+  color: hsl(24, 5%, 18%);
+  padding-left: 0.7em;
+  margin-bottom: 0.7em;
+}
+.dot2::marker {
+  color: hsl(14, 45%, 36%);
+  font-weight: 700;
+}
+.ing {
+  border-bottom: 1px solid rgb(90, 90, 90);
+  padding-bottom: 20px;
+}
+ table {
+  border-spacing: 15px;
+
+ }
+.nut {
+  display: flex; 
+  flex-direction: row; 
+  flex-wrap: nowrap ;
+  justify-content: space-between;
+  padding: .6em 0;
+ 
+
+}
+.nut .value {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-right: 40%;
+  color:   hsl(14, 45%, 36%);
+;
+  font-weight: 700;
+}
+.nut .row {
+  display: flex;
+  padding-left: 8%;
+
+}
+.nut:last-child {
+  padding-bottom: 2em;
+}
